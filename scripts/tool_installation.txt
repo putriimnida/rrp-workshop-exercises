@@ -14,3 +14,8 @@ conda activate fastp_env
 conda install fastp
 fastp --version
 fastp --help
+
+
+
+pixi installation guide:
+curl -fsSL https://pixi.sh/install.sh | bash

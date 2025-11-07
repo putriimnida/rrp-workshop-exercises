@@ -75,6 +75,10 @@ if(!file.exists(opts$maf)){
   stop("The specified MAF file does not exist.")
 }
 
+stopifnot(
+  "The MAF file has a dumb name" = opts$maf != "foo.txt",
+  "The specified MAF file doesn't exist." = file.exists(opts$maf)
+)
 
 # Define constants --------------------------------------
 

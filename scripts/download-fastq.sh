@@ -50,4 +50,16 @@ mv $fastq_r2 $fastq_dir
 
 
 
+# trim the files with fastp
+fastp \
+    -in1 $fastq_dir/$fastq_r1 \
+    -in2 $fastq_dir/$fastq_r2 \
+    -o $fastq_dir/SRR11518889_1.trimmed.fastq.gz \
+    -O $fastq_dir/SRR11518889_2.trimmed.fastq.gz \
+    --detect_adapter_for_pe \
+    --thread 4 \
+    --report_title "Fastp report for $study_id" \
+    --html $fastq_dir/fastp_report_${study_id}.html \
+    --json $fastq_dir/fastp_report_${study_id}.json
+
 

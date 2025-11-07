@@ -1,0 +1,16 @@
+fastp installation guide
+
+# add bioconda and conda forge:
+conda config --add channels bioconda
+conda config --add channels conda-forge
+
+# create conda environment, this isolates fastp and its dependencies from other projects:
+conda create -n fastp_env fastp
+
+# activate the environment:
+conda activate fastp_env
+
+# install fastp:
+conda install fastp
+fastp --version
+fastp --help
